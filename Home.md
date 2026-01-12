@@ -19,11 +19,21 @@ The Product Factory is a strict, file-driven framework for building software pro
 - **Contracts over intent** - AI agents operate under explicit constraints
 - **Quality over speed** - Tests are mandatory, reports must be persisted, regressions block execution
 
+## Quick Start
+
+Choose your path based on your project's current state:
+
+| Path | Use Case |
+|------|----------|
+| **[[Getting Started]]** | New projects (greenfield) - no existing code |
+| **[[Migration Guide]]** | Existing projects - adopt factory on working codebase |
+
 ## Quick Navigation
 
 | Guide | Description |
 |-------|-------------|
 | [[Getting Started]] | Prerequisites and mental model for new operators |
+| [[Migration Guide]] | Adopt factory on existing projects (5-13 hours) |
 | [[Planning Guide]] | Stages 0-7 of the planning process |
 | [[Execution Guide]] | Day-to-day task execution with GO/NEXT protocol |
 | [[Operator Cheat Sheet]] | One-page quick reference |

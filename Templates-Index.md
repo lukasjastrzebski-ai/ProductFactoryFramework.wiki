@@ -28,6 +28,16 @@ Quick navigation to all factory templates.
 | Regression Plan | Regression test plan | [docs/requests/templates/regression_plan.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/requests/templates/regression_plan.md) |
 | Execution Gate | Gate approval form | [docs/requests/templates/execution_gate.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/requests/templates/execution_gate.md) |
 
+## Migration Templates
+
+| Template | Purpose | Location |
+|----------|---------|----------|
+| Migration Assessment | Project evaluation for migration | [docs/migration/templates/migration_assessment.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/migration/templates/migration_assessment.md) |
+| Existing Feature Spec | Retroactive feature documentation | [docs/migration/templates/existing_feature_spec.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/migration/templates/existing_feature_spec.md) |
+| Retroactive ADR | Past decision documentation | [docs/migration/templates/retroactive_adr.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/migration/templates/retroactive_adr.md) |
+| Quality Baseline | Quality metrics baseline | [docs/migration/templates/quality_baseline.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/migration/templates/quality_baseline.md) |
+| Migration Readiness | Migration validation checklist | [docs/migration/templates/migration_readiness_checklist.md](https://github.com/lukasjastrzebski-ai/ProductFactoryFramework/blob/main/docs/migration/templates/migration_readiness_checklist.md) |
+
 ## Factory Templates
 
 | Template | Purpose | Location |
@@ -154,3 +164,4 @@ Executed:
 - [[Planning Guide]] - Using planning templates
 - [[Execution Guide]] - Using execution templates
 - [[Change Management]] - Using request templates
+- [[Migration Guide]] - Using migration templates

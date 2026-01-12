@@ -2,6 +2,19 @@
 
 This guide helps new operators understand the Product Factory and begin using it effectively.
 
+## Choosing Your Path
+
+The factory supports two adoption paths:
+
+| Path | Use Case | Starting Point |
+|------|----------|----------------|
+| **New Project** | Greenfield development, no existing code | Continue with this guide |
+| **Existing Project** | Migrating existing codebase to factory discipline | Go to [[Migration Guide]] |
+
+If you have an existing codebase with working features, use the **[[Migration Guide]]** instead. Migration documents what exists and establishes baselines without requiring code rewrites.
+
+---
+
 ## Prerequisites
 
 Before using this factory:

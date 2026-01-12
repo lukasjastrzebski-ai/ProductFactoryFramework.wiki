@@ -4,6 +4,7 @@
 
 ### Getting Started
 - [[Getting Started]]
+- [[Migration Guide]]
 - [[Planning Guide]]
 - [[Templates Index]]
 
