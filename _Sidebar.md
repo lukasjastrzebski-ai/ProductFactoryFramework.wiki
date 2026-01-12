@@ -5,6 +5,7 @@
 ### Getting Started
 - [[Getting Started]]
 - [[Migration Guide]]
+- [[External Documentation Import]]
 - [[Planning Guide]]
 - [[Templates Index]]
 

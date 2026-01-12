@@ -27,6 +27,7 @@ Choose your path based on your project's current state:
 |------|----------|
 | **[[Getting Started]]** | New projects (greenfield) - no existing code |
 | **[[Migration Guide]]** | Existing projects - adopt factory on working codebase |
+| **[[External Documentation Import]]** | Have docs in Notion/Figma/Linear? Import them |
 
 ## Quick Navigation
 
@@ -34,6 +35,7 @@ Choose your path based on your project's current state:
 |-------|-------------|
 | [[Getting Started]] | Prerequisites and mental model for new operators |
 | [[Migration Guide]] | Adopt factory on existing projects (5-13 hours) |
+| [[External Documentation Import]] | Import existing docs from external tools |
 | [[Planning Guide]] | Stages 0-7 of the planning process |
 | [[Execution Guide]] | Day-to-day task execution with GO/NEXT protocol |
 | [[Operator Cheat Sheet]] | One-page quick reference |
